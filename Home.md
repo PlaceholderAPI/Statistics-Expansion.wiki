@@ -13,6 +13,11 @@ This expansion allows you to obtain minecraft statistic data.
 %statistic_hours_played%
 %statistic_days_played%
 %statistic_time_played%
+%statistic_days_played_remaining%
+%statistic_hours_played_remaining%
+%statistic_minutes_played_remaining%
+%statistic_seconds_played_remaining%
+%statistic_time_since_death%
 %statistic_%
 %statistic_%
 %statistic_%
