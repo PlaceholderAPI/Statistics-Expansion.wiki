@@ -6,8 +6,11 @@ This expansion allows you to obtain a player's minecraft statistic values.
 These placeholders provide the original value representing a players statistic.
 These placeholders allow arguments so you can specify the material or entity type
 for statistics which are a block, item, or entity based stat.
+
 Statistic names can be found here: [Statistics](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Statistic.html)
+
 Material names can be found here: [Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+
 EntityType names can be found here: [Entity Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
 ```
 %statistic_<Statistic>%
