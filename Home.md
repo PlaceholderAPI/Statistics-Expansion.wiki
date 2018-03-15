@@ -13,7 +13,8 @@ Material names can be found here: [Materials](https://hub.spigotmc.org/javadocs/
 
 EntityType names can be found here: [Entity Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
 
-```%statistic_<Statistic>%
+```
+%statistic_<Statistic>%
 %statistic_<Statistic>:<Material/Entity>%
 %statistic_<Statistic>:<Material/Entity>,<Material/Entity>,...%
 ```
