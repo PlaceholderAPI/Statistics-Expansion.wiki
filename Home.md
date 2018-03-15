@@ -12,11 +12,12 @@ Statistic names can be found here: [Statistics](https://hub.spigotmc.org/javadoc
 Material names can be found here: [Materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 
 EntityType names can be found here: [Entity Types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
-```
-%statistic_<Statistic>%
+
+```%statistic_<Statistic>%
 %statistic_<Statistic>:<Material/Entity>%
 %statistic_<Statistic>:<Material/Entity>,<Material/Entity>,...%
 ```
+
 
 ### Custom statistic placeholders
 These placeholders modify the original value representing a players statistic.
